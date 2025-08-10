@@ -1,0 +1,13 @@
+# Ignore appsettings files containing secrets
+appsettings.json
+appsettings.*.json
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dbmdl
+*.pdb
+*.log
+*.vspscc
+*.vssscc
